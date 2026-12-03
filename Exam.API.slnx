@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Exam.API/Exam.API.csproj" />
+  <Project Path="Exam.BLL/Exam.BLL.csproj" />
+  <Project Path="Exam.DAL/Exam.DAL.csproj" />
+</Solution>
